@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "name": "John",
+      "age": 25
+    },
+    {
+      "name": "Sarah",
+      "age": 30
+    }
+  ]
+}
